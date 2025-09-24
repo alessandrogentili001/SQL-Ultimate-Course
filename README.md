@@ -4,7 +4,7 @@ This is the course that will cover everything you need to **master SQL** for fre
 
 ---
 
-## 🛠️ Important Links & Tools:
+## 🛠️ Important Links & Tools
 
 Everything is for Free!
 - **[Datasets](datasets/):** Access to the course dataset (csv files).
